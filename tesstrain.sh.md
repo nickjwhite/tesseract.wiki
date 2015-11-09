@@ -16,29 +16,29 @@ tesstrain.sh needs certain files to use in the training process. These are norma
 
 ## Required files
 
-At a minimum the following files need to be provided in your langdata directory (note that <lang> is the language code, e.g. 'kan' or 'eng'):
+At a minimum the following files need to be provided in your langdata directory (note that [lang] is the language code, e.g. 'kan' or 'eng'):
 
- * <lang>/<lang>.training_text (alternatively this can be specified on the command line with `--training_text /path/to/textfile`)
+ * [lang]/[lang].training_text (alternatively this can be specified on the command line with `--training_text /path/to/textfile`)
 
 ## Optional files
 
 These files can optionally be in your langdata directory and will be used by tesstrain.sh to improve the quality of the training:
 
- * <lang>/<lang>.wordlist (alternatively this can be specified on the command line with `--wordlist /path/to/wordlist`)
- * <lang>/<lang>.word.bigrams
- * <lang>/<lang>.numbers
- * <lang>/<lang>.punc
- * <lang>/<lang>.config
- * <lang>/<lang>.unicharambigs
- * <lang>/<lang>.training_text.bigram_freqs
- * <lang>/<lang>.training_text.unigram_freqs
+ * [lang]/[lang].wordlist (alternatively this can be specified on the command line with `--wordlist /path/to/wordlist`)
+ * [lang]/[lang].word.bigrams
+ * [lang]/[lang].numbers
+ * [lang]/[lang].punc
+ * [lang]/[lang].config
+ * [lang]/[lang].unicharambigs
+ * [lang]/[lang].training_text.bigram_freqs
+ * [lang]/[lang].training_text.unigram_freqs
 
 ## General files
 
-These are general files that can affect multiple languages, but may be edited if needed (note that <Script> is the script name, e.g. 'Greek' or 'Hebrew'):
+These are general files that can affect multiple languages, but may be edited if needed (note that [Script] is the script name, e.g. 'Greek' or 'Hebrew'):
 
- * <Script>.xheights
- * <Script>.unicharset
+ * [Script].xheights
+ * [Script].unicharset
  * font_properties
 
 # Langdata files
